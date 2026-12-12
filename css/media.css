@@ -9,11 +9,6 @@
     margin-bottom: 16px;
   }
 
-  .btn-hero {
-    left: 15px;
-    top: 403px;
-  }
-
   .img-hero {
     margin-top: 104px;
   }
@@ -78,7 +73,6 @@
 
   .btn-courses {
     width: 195px;
-    padding: 20.5px 55.5px;
   }
 
   .courses {
@@ -120,10 +114,6 @@
     padding-right: 75px;
   }
 
-  .btn-hero {
-    top: 352px;
-  }
-
   .img-hero {
     display: none;
   }
@@ -145,7 +135,6 @@
   }
 
   .about-title {
-    left: 215px;
     width: 330px;
   }
 
@@ -179,7 +168,6 @@
 
   .btn-courses {
     width: 180px;
-    padding: 20.5px 48px;
   }
 
 }
@@ -194,6 +182,22 @@
     display: none !important;
   }
 
+  .nav.header-nav--active {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .header-nav--active .header-list {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .header-nav--active .list-inline-item:not(:last-child) {
+    margin-right: 0;
+  }
+
   .header-menu {
     display: block;
   }
@@ -203,8 +207,8 @@
   }
 
   .header-logo-img {
-    Width: 72px;
-    Height: 16px;
+    width: 72px;
+    height: 16px;
   }
 
   .hero {
@@ -228,8 +232,6 @@
   .btn-hero {
     width: 213px;
     height: 60px;
-    padding: 21px 54px;
-    top: 228px;
   }
 
   .text-btn {
@@ -325,6 +327,5 @@
 
   .btn-courses {
     width: 195px;
-    padding: 22.5px 55px;
   }
 }

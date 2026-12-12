@@ -9,8 +9,8 @@
   <link rel="stylesheet" href="css/bootstrap-grid.min.css">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/media.css">
-  <link rel="icon" href="img/Vector.png" type="image/svg+xml">
-  <title>ДЗ-сетки</title>
+  <link rel="icon" href="img/Vector.png" type="image/png">
+  <title>Курсы 3D-моделирования — Skillbox</title>
 </head>
 
 <body>
@@ -18,18 +18,19 @@
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-3 col-md-3 col-sm-12">
-          <a href="#" class="header-logo">
-            <img src="img/header.svg" class="header-logo-img" alt="logo">
+          <a href="#" class="header-logo" aria-label="Skillbox — на главную">
+            <img src="img/header.svg" class="header-logo-img" alt="Skillbox">
           </a>
-          <button class="header-menu heder-but">
+          <button class="header-menu" type="button" aria-label="Открыть меню" aria-controls="header-nav"
+            aria-expanded="false">
             <span class="heder-line"></span>
           </button>
         </div>
         <div class="col-lg-9 col-md-9 d-flex justify-content-end col-sm-12">
-          <nav class=" nav header-nav d-flex">
+          <nav id="header-nav" class="nav header-nav d-flex">
             <ul class="header-list list-inline list-reset d-flex">
-              <li class="header-list-item list-inline-item"><a href="#Main" class="header-link">Главная</a></li>
-              <li class="header-list-item list-inline-item"><a href="#about us" class="header-link">О&nbsp;нас</a>
+              <li class="header-list-item list-inline-item"><a href="#hero" class="header-link">Главная</a></li>
+              <li class="header-list-item list-inline-item"><a href="#about-us" class="header-link">О&nbsp;нас</a>
               </li>
               <li class="header-list-item list-inline-item">
                 <a href="#Teachers" class="header-link">
@@ -59,13 +60,13 @@
               Следует отметить, что существующая теория способствует повышению качества благоприятных перспектив. Не
               следует, однако, забывать.
             </p>
-            <button class="btn-hero text-btn">Выбрать курс</button>
+            <button class="btn-hero text-btn" type="button">Выбрать курс</button>
           </div>
           <div class="col-lg-7 col-md-6">
             <div class="img-hero" aria-hidden="true">
               <picture>
                 <source srcset="img/hero-768.svg" media="(max-width: 768px)">
-                <img src="img/hero.svg"  class="hero-img" alt="hero">
+                <img src="img/hero.svg" class="hero-img" alt="">
               </picture>
             </div>
           </div>
@@ -121,13 +122,13 @@
                 <source srcset="img/teachers-320.jpg" media="(max-width: 320px)">
                 <source srcset="img/teachers-576.jpg" media="(max-width: 576px)">
                 <source srcset="img/teachers-768.jpg" media="(max-width: 768px)">
-                <img src="img/teachers.jpg" class="Teachers-img" alt="Vladimer Petrov">
+                <img src="img/teachers.jpg" class="Teachers-img" alt="Владимир Петров">
               </picture>
               <div class="Teach-text">
                 <h3 class="Teachers-h3">Владимир Петров</h3>
                 <p class="Teachers-text">
                   Лишь непосредственные участники технического прогресса неоднозначны и будут в&nbsp;равной степени
-                  <br class="mob-768">предоставлены сами себе.
+                  <br class="mob-768"> предоставлены сами себе.
                 </p>
               </div>
             </div>
@@ -138,7 +139,7 @@
                 <source srcset="img/teachers-2-320.jpg" media="(max-width: 320px)">
                 <source srcset="img/teachers-2-576.jpg" media="(max-width: 576px)">
                 <source srcset="img/teachers-2-768.jpg" media="(max-width: 768px)">
-                <img src="img/teachers-2.jpg" class="Teachers-img" alt="hero">
+                <img src="img/teachers-2.jpg" class="Teachers-img" alt="Денис Сергеев">
               </picture>
               <div class="Teach-text">
                 <h3 class="Teachers-h3">Денис Сергеев</h3>
@@ -154,7 +155,7 @@
                 <source srcset="img/teachers-3-320.jpg" media="(max-width: 320px)">
                 <source srcset="img/teachers-3-576.jpg" media="(max-width: 576px)">
                 <source srcset="img/teachers-3-768.jpg" media="(max-width: 768px)">
-                <img src="img/teachers-3.jpg" class="Teachers-img" alt="hero">
+                <img src="img/teachers-3.jpg" class="Teachers-img" alt="Михаил Андреев">
               </picture>
               <div class="Teach-text">
                 <h3 class="Teachers-h3">Михаил Андреев</h3>
@@ -171,7 +172,7 @@
                 <source srcset="img/teachers-4-320.jpg" media="(max-width: 320px)">
                 <source srcset="img/teachers-4-576.jpg" media="(max-width: 576px)">
                 <source srcset="img/teachers-4-768.jpg" media="(max-width: 768px)">
-                <img src="img/teachers-4.jpg" class="Teachers-img" alt="hero">
+                <img src="img/teachers-4.jpg" class="Teachers-img" alt="Константин Дмитриев">
               </picture>
               <div class="Teach-text">
                 <h3 class="Teachers-h3">Константин Дмитриев</h3>
@@ -201,7 +202,7 @@
                 <source srcset="img/courses-320.jpg" media="(max-width: 320px)">
                 <source srcset="img/courses-576.jpg" media="(max-width: 576px)">
                 <source srcset="img/courses-768.jpg" media="(max-width: 768px)">
-                <img src="img/courses.jpg" alt="hero" class="courses-img">
+                <img src="img/courses.jpg" alt="Cinema 4d для начинающих" class="courses-img">
               </picture>
               <span class="text-ch">60 часов</span>
               <div class="text-courses">
@@ -211,7 +212,7 @@
                   системы массового участия. Следует отметить, что сложившаяся структура организации
                   напрямую зависит от стандартных подходов.
                 </p>
-                <button class="btn-courses text-btn-2">Подробнее</button>
+                <button class="btn-courses text-btn-2" type="button">Подробнее</button>
               </div>
             </div>
           </li>
@@ -221,7 +222,7 @@
                 <source srcset="img/courses-2-320.jpg" media="(max-width: 320px)">
                 <source srcset="img/courses-2-576.jpg" media="(max-width: 576px)">
                 <source srcset="img/courses-2-768.jpg" media="(max-width: 768px)">
-                <img src="img/courses-2.jpg" alt="hero" class="courses-img">
+                <img src="img/courses-2.jpg" alt="Blender: продвинутый уровень" class="courses-img">
               </picture>
               <span class="text-ch">40 часов</span>
               <div class="text-courses">
@@ -230,7 +231,7 @@
                   Но&nbsp;убеждённость некоторых оппонентов в значительной степени обусловливает важность форм
                   воздействия.&nbsp; Внезапно, тщательные исследования конкурентов представлены.
                 </p>
-                <button class="btn-courses text-btn-2">Подробнее</button>
+                <button class="btn-courses text-btn-2" type="button">Подробнее</button>
               </div>
             </div>
           </li>
@@ -240,7 +241,7 @@
                 <source srcset="img/courses-3-320.jpg" media="(max-width: 320px)">
                 <source srcset="img/courses-3-576.jpg" media="(max-width: 576px)">
                 <source srcset="img/courses-3-768.jpg" media="(max-width: 768px)">
-                <img src="img/courses-3.jpg" alt="hero" class="courses-img">
+                <img src="img/courses-3.jpg" alt="Визуализация в 3ds Max" class="courses-img">
               </picture>
               <span class="text-ch">40 часов</span>
               <div class="text-courses">
@@ -249,7 +250,7 @@
                   Повседневная практика показывает, что сложившаяся структура организации обеспечивает
                   актуальность кластеризации усилий.
                 </p>
-                <button class="btn-courses text-btn-2">Подробнее</button>
+                <button class="btn-courses text-btn-2" type="button">Подробнее</button>
               </div>
             </div>
           </li>
@@ -259,7 +260,7 @@
                 <source srcset="img/courses-4-320.jpg" media="(max-width: 320px)">
                 <source srcset="img/courses-4-576.jpg" media="(max-width: 576px)">
                 <source srcset="img/courses-4-768.jpg" media="(max-width: 768px)">
-                <img src="img/courses-4.jpg" alt="hero" class="courses-img">
+                <img src="img/courses-4.jpg" alt="Скульптинг в ZBrush" class="courses-img">
               </picture>
               <span class="text-ch">80 часов</span>
               <div class="text-courses">
@@ -269,7 +270,7 @@
                   определения и уточнения прогресса профессионального сообщества! В частности, постоянный
                   количественный рост и сфера нашей активности.
                 </p>
-                <button class="btn-courses text-btn-2">Подробнее</button>
+                <button class="btn-courses text-btn-2" type="button">Подробнее</button>
               </div>
             </div>
           </li>
